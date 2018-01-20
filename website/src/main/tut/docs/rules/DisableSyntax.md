@@ -42,7 +42,6 @@ It contains the following elements:
 There're also rules that rewrite syntax:
 
 * transforming `final val` to `val` (It breaks incremental compilation, see more <https://github.com/sbt/zinc/issues/227>) (_Since 0.5.8_)
-* transforming `case class` to `final case class` (_Since 0.5.8_)
  
 To disallow a syntax:
 
@@ -63,5 +62,4 @@ DisableSyntax.noValInAbstract = true
 DisableSyntax.noImplicitObject = true
 DisableSyntax.noImplicitConversion = true
 DisableSyntax.noFinalVal = true
-DisableSyntax.noNonFinalCaseClass = true
 ```
