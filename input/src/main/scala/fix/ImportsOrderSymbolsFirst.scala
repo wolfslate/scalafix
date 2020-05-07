@@ -2,6 +2,7 @@
 rules = [OrganizeImports]
 OrganizeImports {
   groupedImports = Keep
+  importSelectorsOrder = Keep
   importsOrder = SymbolsFirst
 }
  */
