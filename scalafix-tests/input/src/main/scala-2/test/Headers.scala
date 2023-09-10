@@ -10,6 +10,10 @@
  */
 
 /*
+  foo = bar
+*/
+
+/*
 rules = [
   "class:scalafix.test.NoDummy"
 ]
